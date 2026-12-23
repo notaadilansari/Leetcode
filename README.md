@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/notaadilansari/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/notaadilansari/Leetcode/tree/master/0035-search-insert-position) |
 | [0189-rotate-array](https://github.com/notaadilansari/Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/notaadilansari/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/notaadilansari/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/notaadilansari/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Binary Search
@@ -27,5 +28,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/notaadilansari/Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/notaadilansari/Leetcode/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/notaadilansari/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
