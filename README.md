@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/notaadilansari/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/notaadilansari/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/notaadilansari/Leetcode/tree/master/0035-search-insert-position) |
+| [0054-spiral-matrix](https://github.com/notaadilansari/Leetcode/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/notaadilansari/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/notaadilansari/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/notaadilansari/Leetcode/tree/master/0268-missing-number) |
@@ -67,5 +68,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/notaadilansari/Leetcode/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/notaadilansari/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/notaadilansari/Leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
