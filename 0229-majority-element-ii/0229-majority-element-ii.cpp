@@ -2,17 +2,58 @@
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
-        unordered_map<int,int> mpp;
-        vector<int> temp;
-        int threshold = nums.size() / 3;
+        int count1=0,count2=0;
+        int ele1=INT_MIN;
+        int ele2=INT_MIN;
         for (int i = 0; i < nums.size(); i++)
         {
-            mpp[nums[i]]++;
-            if (mpp[nums[i]]==threshold+1)
+            if (count1==0&&nums[i]!=ele2)
             {
-                temp.push_back(nums[i]);
+                count1++;
+                ele1=nums[i];
+            }
+            else if (count2==0&&nums[i]!=ele1)
+            {
+                count2++;
+                ele2=nums[i];
+            }
+            else if (nums[i]==ele1)
+            {
+                count1++;
+            }
+            else if (nums[i]==ele2)
+            {
+                count2++;
+            }
+            else{
+                count2--;
+                count1--;
             }
         }
-        return temp;
+        count2=0;
+        count1=0;
+        for (int i = 0; i < nums.size(); i++)
+        {
+            if (nums[i]==ele1)
+            {
+                count1++;
+            }
+            else if (nums[i]==ele2)
+            {
+                count2++;
+            }
+        }
+        vector <int> ans;
+        int threshold=(int)(nums.size()/3)+1;
+        if (count1>=threshold)
+        {
+            ans.push_back(ele1);
+        }
+        if (count2>=threshold)
+        {
+            ans.push_back(ele2);
+        }
+        return ans;
+    
     }
 };
