@@ -1,11 +1,25 @@
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
-        int singlenumber=0;
-        for (int i = 0; i < nums.size(); i++)
+        int low=0;
+        int high=nums.size()-1;
+        while (low<high)
         {
-            singlenumber=singlenumber^nums[i];
-        }
-        return singlenumber;
+            int mid=(int)(low+high)/2;
+            if (mid%2==1)
+            {
+                mid--;
+            }
+            if (nums[mid]==nums[mid+1])
+            {
+                low=mid+2;
+            }
+            else{
+                high=mid;
+            }
+        } 
+        return nums[low];
+    
+        
     }
 };
