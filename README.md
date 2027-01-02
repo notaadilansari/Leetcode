@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/notaadilansari/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/notaadilansari/Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/notaadilansari/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/notaadilansari/Leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/notaadilansari/Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/notaadilansari/Leetcode/tree/master/0189-rotate-array) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/notaadilansari/Leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/notaadilansari/Leetcode/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/notaadilansari/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/notaadilansari/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/notaadilansari/Leetcode/tree/master/0169-majority-element) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/notaadilansari/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/notaadilansari/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/notaadilansari/Leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/notaadilansari/Leetcode/tree/master/0125-valid-palindrome) |
