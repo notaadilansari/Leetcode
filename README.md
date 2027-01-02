@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/notaadilansari/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/notaadilansari/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/notaadilansari/Leetcode/tree/master/0268-missing-number) |
+| [0451-sort-characters-by-frequency](https://github.com/notaadilansari/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/notaadilansari/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [3842-toggle-light-bulbs](https://github.com/notaadilansari/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3843-first-element-with-unique-frequency](https://github.com/notaadilansari/Leetcode/tree/master/3843-first-element-with-unique-frequency) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/notaadilansari/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/notaadilansari/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/notaadilansari/Leetcode/tree/master/0268-missing-number) |
+| [0451-sort-characters-by-frequency](https://github.com/notaadilansari/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3842-toggle-light-bulbs](https://github.com/notaadilansari/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/notaadilansari/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/notaadilansari/Leetcode/tree/master/0229-majority-element-ii) |
+| [0451-sort-characters-by-frequency](https://github.com/notaadilansari/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3843-first-element-with-unique-frequency](https://github.com/notaadilansari/Leetcode/tree/master/3843-first-element-with-unique-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -204,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/notaadilansari/Leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/notaadilansari/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/notaadilansari/Leetcode/tree/master/0344-reverse-string) |
+| [0451-sort-characters-by-frequency](https://github.com/notaadilansari/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/notaadilansari/Leetcode/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/notaadilansari/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
@@ -218,4 +222,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/notaadilansari/Leetcode/tree/master/0796-rotate-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/notaadilansari/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/notaadilansari/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
